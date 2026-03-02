@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+
+# Dados gerados
+data/obra_industrial.csv
+
+# IDE
+.vscode/
+.idea/

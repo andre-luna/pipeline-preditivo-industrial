@@ -1,0 +1,6 @@
+Notas sobre os gráficos gerados:
+
+1. Feature Importance: Top variáveis são tamanho_equipe (1.74), chuva (1.72), fase_obra_Tubulação Primária (1.27), fase_obra_Tubulação Secundária (1.19), material_disponivel_pct (0.80)
+2. Curva S: Avanço real fica muito adiantado vs planejado (dataset simulado com produtividade alta nas fases de tubulação)
+3. Comparação de modelos: Regressão Logística (89.0% acc, 0.926 F1), Random Forest (83.6% acc, 0.891 F1), Gradient Boosting (86.3% acc, 0.907 F1)
+4. Resultados realistas e didáticos - perfeito para portfólio

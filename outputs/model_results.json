@@ -1,0 +1,23 @@
+{
+  "melhor_modelo": "Regressão Logística",
+  "resultados": {
+    "Regressão Logística": {
+      "accuracy": 0.8904,
+      "precision": 0.9091,
+      "recall": 0.9434,
+      "f1_score": 0.9259
+    },
+    "Random Forest": {
+      "accuracy": 0.8356,
+      "precision": 0.8596,
+      "recall": 0.9245,
+      "f1_score": 0.8909
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.863,
+      "precision": 0.8909,
+      "recall": 0.9245,
+      "f1_score": 0.9074
+    }
+  }
+}
